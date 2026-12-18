@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *{
     padding: 0;
     margin: 0;
@@ -26,4 +27,34 @@ a{
 button{
     color:white;
     background-color:#f08804;
+=======
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: gray;
+}
+#logo{
+    color: #f08804;
+}
+div{
+    color: white ;
+    height: 60px;
+    background-color: #0f1111;
+    border: 5px solid white;
+}
+p{
+    color: #f08804;
+    font-size: 25px;
+}
+a{
+    color:white;
+    text-decoration: none;
+    margin-right: 200px;
+}
+button{
+    color:white;
+    background-color:#f08804;
+>>>>>>> ad62dac1c676d65038227931d8a11a6232c0ece7
 }
